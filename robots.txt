@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lkhservice849-cpu.github.io/Mon-site/sitemap.xml
+Sitemap: https://lkhservice.com/sitemap.xml

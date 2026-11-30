@@ -3,7 +3,9 @@
 Site statique (HTML, CSS, JavaScript sans dépendance) de LKH Service – Paul Claudio : débroussaillage, abattage d'arbres, élagage et taille de haies en Isère et alentours.
 Aucun cookie, aucune ressource tierce : polices et scripts sont hébergés avec le site.
 
-En ligne via GitHub Pages : https://lkhservice849-cpu.github.io/Mon-site/
+Adresse du site : https://lkhservice.com (hébergé par GitHub Pages ; l'ancienne adresse https://lkhservice849-cpu.github.io/Mon-site/ y renvoie une fois le domaine activé).
+
+Réglages DNS du domaine chez le registraire : quatre enregistrements A sur le domaine nu (`@`) vers 185.199.108.153, 185.199.109.153, 185.199.110.153 et 185.199.111.153, et un enregistrement CNAME `www` vers `lkhservice849-cpu.github.io.` Le fichier `CNAME` à la racine du dépôt (contenu : `lkhservice.com`) active le domaine sur GitHub Pages ; cocher ensuite « Enforce HTTPS » dans Settings → Pages.
 
 ## Pages
 
@@ -30,7 +32,6 @@ En ligne via GitHub Pages : https://lkhservice849-cpu.github.io/Mon-site/
 ## Reste à compléter
 
 - **Médiateur de la consommation** (obligatoire pour la clientèle de particuliers, art. L.612-1 du Code de la consommation) : nom, adresse et site dans `mentions-legales.html` et `cgv.html` (zones surlignées en jaune).
-- **Nom de domaine** : une fois acheté, remplacer `https://lkhservice849-cpu.github.io/Mon-site` dans les pages (balises `canonical` et `og:`), `sitemap.xml` et `robots.txt`, puis l'indiquer dans Settings → Pages → Custom domain.
 - **Photos de chantiers** : les paires avant/après (accueil, page Réalisations, pages services) sont des exemples où l'avant et l'après ne montrent pas le même lieu. Pour mettre vos chantiers, remplacer les fichiers de `assets/img/photos/avant-apres/` par vos photos (même nom, format portrait 4:5), puis retirer la mention « Exemple en photos d'illustration » dans le générateur.
 - **Avis clients** : aucun pour l'instant ; à ajouter quand de vrais avis seront disponibles.
 
