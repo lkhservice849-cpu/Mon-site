@@ -12,7 +12,7 @@ Réglages DNS du domaine chez le registraire : quatre enregistrements A sur le d
 | Fichier | Contenu |
 |---|---|
 | `index.html` | Accueil : ouverture « LKH Service » avec image qui s'agrandit, diaporama des services, grille des services, étapes, réalisations, maquette 3D, secteur |
-| `realisations.html` | Avant / après en exemples (photos d'illustration, lieux différents) en attendant les photos de chantiers |
+| `realisations.html` | Réalisations : message « Prochainement » en attendant les photos avant / après des chantiers |
 | `services.html` | Liste des services + questions fréquentes |
 | `service-*.html` | Une page par service (5) : détail et bon à savoir |
 | `tarifs.html` | Fonctionnement du devis (aucun prix affiché) |
@@ -26,13 +26,12 @@ Réglages DNS du domaine chez le registraire : quatre enregistrements A sur le d
 - `assets/js/main.js` : menu, ouverture, diaporama, apparitions au défilement, comparateurs, formulaire
 - `assets/js/scene.js` : maquette 3D interactive de l'accueil (canvas, sans bibliothèque). Réglages possibles par attributs `data-yaw`, `data-t`, `data-zoom`, `data-target`, `data-static` (rendu d'images fixes).
 - `assets/img/photos/` : photos libres de droits (banque d'images Pexels, licence Pexels : usage commercial gratuit, attribution non obligatoire). Elles illustrent les métiers et ne représentent pas des chantiers de LKH Service (mention dans les mentions légales). Pour mettre une photo à vous à la place, gardez le même nom de fichier et les mêmes proportions.
-- `assets/img/photos/avant-apres/` : paires avant/après d'illustration (Pexels), au format 4:5 (900 × 1125), nommées `haies-avant.webp`, `haies-apres.webp`, etc.
 - `assets/fonts/` : Archivo (texte et titres) et Fraunces (logo), licence SIL OFL
 
 ## Reste à compléter
 
 - **Médiateur de la consommation** (obligatoire pour la clientèle de particuliers, art. L.612-1 du Code de la consommation) : nom, adresse et site dans `mentions-legales.html` et `cgv.html` (zones surlignées en jaune).
-- **Photos de chantiers** : les paires avant/après (accueil, page Réalisations, pages services) sont des exemples où l'avant et l'après ne montrent pas le même lieu. Pour mettre vos chantiers, remplacer les fichiers de `assets/img/photos/avant-apres/` par vos photos (même nom, format portrait 4:5), puis retirer la mention « Exemple en photos d'illustration » dans le générateur.
+- **Photos de chantiers** : l'accueil, la page Réalisations et les pages services affichent « Prochainement » à la place des avant / après. Il suffira d'envoyer les photos (un avant et un après du même endroit) pour les ajouter.
 - **Avis clients** : aucun pour l'instant ; à ajouter quand de vrais avis seront disponibles.
 
 ## Formulaire de devis
